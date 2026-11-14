@@ -1,0 +1,292 @@
+{
+  "schema_version": "2.0",
+  "paper_id": "10.1038--s41467-025-65025-2",
+  "run_id": "r_rng_5e22fc4554860f23",
+  "paper_metadata": {
+    "authors": "Carlos O. Ontiveros, Myrna G. Garcia, Clare E. Murray, Yilun Deng, Haiyan Bai, Christopher Tanner, Bernice Leung, Xin Li, Alvaro Padron, Ryan M. Reyes, Aravind Kancharla, Kah Teong Soh, Shanmugarajan Krishnan, Dhan Chand, Akshaya Balasubramanian, Courtney Hegner, Claudia V. Jakubzick, Harshita B. Gupta, Mary Jo Turk, Mark Sundrud, Jose R. Conejo-Garcia, Tyler J. Curiel",
+    "journal": "Nature Communications",
+    "year": 2025,
+    "doi": "10.1038/s41467-025-65025-2",
+    "journal_normalized": "Nature Communications",
+    "authors_list": [
+      {
+        "given": "Carlos O.",
+        "family": "Ontiveros",
+        "full": "Carlos O. Ontiveros"
+      },
+      {
+        "given": "Myrna G.",
+        "family": "Garcia",
+        "full": "Myrna G. Garcia"
+      },
+      {
+        "given": "Clare E.",
+        "family": "Murray",
+        "full": "Clare E. Murray"
+      },
+      {
+        "given": "Yilun",
+        "family": "Deng",
+        "full": "Yilun Deng"
+      },
+      {
+        "given": "Haiyan",
+        "family": "Bai",
+        "full": "Haiyan Bai"
+      },
+      {
+        "given": "Christopher",
+        "family": "Tanner",
+        "full": "Christopher Tanner"
+      },
+      {
+        "given": "Bernice",
+        "family": "Leung",
+        "full": "Bernice Leung"
+      },
+      {
+        "given": "Xin",
+        "family": "Li",
+        "full": "Xin Li"
+      },
+      {
+        "given": "Alvaro",
+        "family": "Padron",
+        "full": "Alvaro Padron"
+      },
+      {
+        "given": "Ryan M.",
+        "family": "Reyes",
+        "full": "Ryan M. Reyes"
+      },
+      {
+        "given": "Aravind",
+        "family": "Kancharla",
+        "full": "Aravind Kancharla"
+      },
+      {
+        "given": "Kah Teong",
+        "family": "Soh",
+        "full": "Kah Teong Soh"
+      },
+      {
+        "given": "Shanmugarajan",
+        "family": "Krishnan",
+        "full": "Shanmugarajan Krishnan"
+      },
+      {
+        "given": "Dhan",
+        "family": "Chand",
+        "full": "Dhan Chand"
+      },
+      {
+        "given": "Akshaya",
+        "family": "Balasubramanian",
+        "full": "Akshaya Balasubramanian"
+      },
+      {
+        "given": "Courtney",
+        "family": "Hegner",
+        "full": "Courtney Hegner"
+      },
+      {
+        "given": "Claudia V.",
+        "family": "Jakubzick",
+        "full": "Claudia V. Jakubzick"
+      },
+      {
+        "given": "Harshita B.",
+        "family": "Gupta",
+        "full": "Harshita B. Gupta"
+      },
+      {
+        "given": "Mary Jo",
+        "family": "Turk",
+        "full": "Mary Jo Turk"
+      },
+      {
+        "given": "Mark",
+        "family": "Sundrud",
+        "full": "Mark Sundrud"
+      },
+      {
+        "given": "Jose R.",
+        "family": "Conejo-Garcia",
+        "full": "Jose R. Conejo-Garcia"
+      },
+      {
+        "given": "Tyler J.",
+        "family": "Curiel",
+        "full": "Tyler J. Curiel"
+      }
+    ],
+    "metadata_status": "offline"
+  },
+  "findings": [
+    {
+      "slug": "rng_s_41467_2025_65025_moesm4__fig_6d_r_mt_0",
+      "producer": "rng_track",
+      "technique": "no_tool_exists",
+      "computed_by": "deterministic_track",
+      "title": "41467_2025_65025_MOESM4_ESM.xlsx sheet Fig. 6d, column 'Ratio': 20 values reproduce R set…",
+      "description": "41467_2025_65025_MOESM4_ESM.xlsx sheet Fig. 6d, column 'Ratio': 20 values in 1 block(s) equal, point for point, in the order the values are stored, an affine image of the draws a R generator emits after set.seed(0) (largest residual 8.0e-16 of the value range; a chance match this close is expected about 10^-53 times across the whole search). An innocent explanation exists when the figure shows simulated or illustrative data: check whether the paper says so before reading it as measured data.",
+      "location": "41467_2025_65025_MOESM4_ESM.xlsx sheet Fig. 6d, column 'Ratio', cells D23:D42",
+      "outcome": "problem",
+      "provisional_severity": 3,
+      "severity_is_provisional": true,
+      "impossible": false,
+      "quarantined": true,
+      "quarantine_reason": "rngdetect: a new deterministic detector. A match shows that these values equal the output of a seeded random-number generator; it does not show that the paper presents them as measured data (simulation and illustration figures are legitimate). Synthetic benchmark 18/18, but precision on real papers is not yet measured, so read the figure and its caption before treating this as evidence.",
+      "inputs": {
+        "file": "41467_2025_65025_MOESM4_ESM.xlsx",
+        "page": null,
+        "generator": "r_mt:uniform",
+        "seed": 0,
+        "stream_position": 21,
+        "n_values": 20,
+        "n_blocks": 1,
+        "match_kind": "ordered",
+        "tier": 1,
+        "excess_bits": 175.5,
+        "log10_chance": -52.8,
+        "sheet": "Fig. 6d",
+        "column": "Ratio",
+        "cells": [
+          "D23:D42"
+        ],
+        "cells_exact": true
+      },
+      "reported": {
+        "observed_first_values": [
+          0.947764,
+          0.369714,
+          0.721339,
+          0.300444,
+          0.413777,
+          0.508891,
+          0.210712,
+          0.50591,
+          0.895753,
+          0.472279,
+          0.585664,
+          0.679653,
+          0.594833,
+          0.348974,
+          0.861899,
+          0.734773,
+          0.835392,
+          0.286355,
+          0.778969,
+          0.52902
+        ],
+        "units": "source coordinates"
+      },
+      "computed": {
+        "generated_first_values": [
+          0.947764,
+          0.369714,
+          0.721339,
+          0.300444,
+          0.413777,
+          0.508891,
+          0.210712,
+          0.50591,
+          0.895753,
+          0.472279,
+          0.585664,
+          0.679653,
+          0.594833,
+          0.348974,
+          0.861899,
+          0.734773,
+          0.835392,
+          0.286355,
+          0.778969,
+          0.52902
+        ],
+        "blocks": [
+          {
+            "tier": 1,
+            "kind": "ordered",
+            "generator": "r_mt:uniform",
+            "seed": 0,
+            "offset": 21,
+            "n": 20,
+            "obs_start": 21,
+            "obs_end": 41,
+            "axis": "column",
+            "family": "Ratio",
+            "scope": "family",
+            "role_hint": "data",
+            "rel_resid": 7.961888095033024e-16,
+            "excess_bits": 175.45990800242612,
+            "log10_chance": -52.81869534517288,
+            "loc": null,
+            "scale": null,
+            "a": 0.1999999999999998,
+            "b": 0.8000000000000003,
+            "max_abs_resid": 6.661338147750939e-16,
+            "tolerance": 1e-10,
+            "kit_block": "F1B1",
+            "clipped_indices": [],
+            "replay_params": {
+              "a": 0.2,
+              "b": 0.8,
+              "decimals": 1,
+              "form": "a + b * draw",
+              "printed_as": "round",
+              "clipped_at_bound": 0,
+              "misses_printed_precision_by_steps": null
+            }
+          }
+        ],
+        "n_blocks_not_listed": 0,
+        "replay": "# ---- r_mt, seed 0: 1 matched block(s) ----\nset.seed(0)\n# stream position 21: sheet Fig. 6d Ratio axis column [family] obs[21:41] (source coordinate units; tier 1, n=20, max|resid|=6.66e-16)\nrunif(20, 0.2, 1)\n",
+        "replay_kit": {
+          "dir": "forensic_review_rng/replay",
+          "blocks": [
+            "F1B1"
+          ],
+          "all_reproduced": true,
+          "python": null,
+          "r": "20 of 20 claimed values reproduced in R.",
+          "octave": null,
+          "not_replayable": []
+        }
+      },
+      "anchors": [
+        {
+          "kind": "table_cell",
+          "file": "supplementary/41467_2025_65025_MOESM4_ESM.xlsx",
+          "cells": [
+            "D23:D42"
+          ],
+          "label": "Ratio",
+          "approximate": false,
+          "sheet": "Fig. 6d"
+        }
+      ],
+      "notes": "Reproduce with: rngdetect screen '41467_2025_65025_MOESM4_ESM.xlsx' (rngdetect 0.1.0, code 3f0d7aa1d74ca016). The replay in `computed.replay` regenerates the matched values; `computed.blocks` lists every matched block. Matched cells are listed per block in `anchors` (file supplementary/41467_2025_65025_MOESM4_ESM.xlsx, sheet 'Fig. 6d').",
+      "reproduction_kind": "no_command_applies",
+      "finding_id": "f_e70082382aa8aee8",
+      "finding_id_hasher": "1",
+      "severity": 3
+    }
+  ],
+  "channels": {
+    "rng_track": {
+      "state": "ran",
+      "detail": "rngdetect 0.1.0 screened the article XML and 1 supplementary spreadsheet(s). 10.1038--s41467-025-65025-2.xml: 0 table(s) with cells, 0 numeric column(s)/row(s) of 8 or more values searched; 41467_2025_65025_MOESM4_ESM.xlsx: 299 numeric column(s)/row(s) searched"
+    }
+  },
+  "adjudication": {
+    "ran": false
+  },
+  "provenance": {
+    "pipeline_version": "rngdetect 0.1.0 (code 3f0d7aa1d74ca016)",
+    "analysed_at": "2026-11-13T18:04:24+00:00",
+    "analysed_at_source": "recorded",
+    "backend": "rngdetect"
+  },
+  "paper_title": "Anti-PD-L2 immunotherapy is efficacious against melanoma in aged hosts through IL-17 and IFNγ signalling"
+}
