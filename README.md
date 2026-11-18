@@ -94,7 +94,7 @@ Generated values are shown to 15 significant digits, as stored. `diff` is publis
 - **Draws 0–20.** Nothing in the sheet equals them. That 21 equals the number of Tgd1 rows may be a coincidence or may reflect an earlier use of the stream.
 - **Where the Tgd17 `Ratio` values would otherwise come from.** The Tgd17 values are not fractions of whole cells, unlike Tgd1, and do not track `Expr` (items 1 and 3). We cannot say whether they replaced counts, were a placeholder, or arose in another way.
 - **The sign and scale of Tgd17 `Expr`** (all negative) is not described in the paper.
-- **The rest of the workbook.** The screen tested 299 numeric sequences in this workbook and filed this one finding (`screen/run_meta.json`); that is a screen result, not proof that no other cell is generated.
+- **The rest of the workbook.** The screen tested 299 numeric sequences in this workbook and filed this one finding (the screen's run record); that is a screen result, not proof that no other cell is generated.
 
 ## Open checks
 
