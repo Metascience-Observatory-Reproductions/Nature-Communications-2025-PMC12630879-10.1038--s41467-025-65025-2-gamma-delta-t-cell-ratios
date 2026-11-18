@@ -11,6 +11,10 @@
 
 Ontiveros C.O., Garcia M.G., Murray C.E., Deng Y., Bai H., Tanner C., Leung B., Li X., Padron A., Reyes R.M., Kancharla A., Soh K.T., Krishnan S., Chand D., Balasubramanian A., Hegner C., Jakubzick C.V., Gupta H.B., Turk M.J., Sundrud M., Conejo-Garcia J.R., Curiel T.J. "Anti-PD-L2 immunotherapy is efficacious against melanoma in aged hosts through IL-17 and IFNγ signalling." *Nature Communications* 2025; 16: 10176. [doi:10.1038/s41467-025-65025-2](https://doi.org/10.1038/s41467-025-65025-2) · [Europe PMC](https://europepmc.org/article/PMC/PMC12630879).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 `Nature-Communications-2025-PMC12630879-10.1038--s41467-025-65025-2-gamma-delta-t-cell-ratios.csv` is sheet "Fig. 6d" of the Source Data file `41467_2025_65025_MOESM4_ESM.xlsx`, transcribed as stored: 41 rows, columns `Tgd.Subtypes`, `Age`, `Expr`, `Ratio`, plus `sheet_row`. Rows 2–22 are Tgd1 (21 patient ages, 29–83), rows 23–42 Tgd17 (20 ages; age 56 has no Tgd17 row). Values are stored with 15 significant digits.
@@ -178,7 +182,3 @@ cd rngdetect_replay_kit && python replay.py && Rscript replay.R
 ```
 
 **Funding stated** (Acknowledgements). "C.O.O. was supported by NCI F31 CA281345. C.E.M. was supported by the Graduate Research in Immunology Program training grant NIH T32 AI138944 and the National Center for Advancing Translational Sciences, National Institutes of Health, through Grant TL1 TR002647. C.O.O, M.G.G, C.E.M, and R.M.R were supported by the South Texas Medical Scientist Training Program at UT Health San Antonio (T32GM113896, T32GM145432). T.J.C. received funding from NCI (CA054174, CA268641, CA023108, CA292467), The Clayton Foundation, The Skinner Endowment, the Owens Foundation, Guyre funds, Lawton Family Funds, and the Gmelich Chair. C.V.J. received funding from NIH (HL115334, HL135001, HL155458). M.J.T. received funding from NCI (CA254042, CA22502), the Knights of the York Cross of Honour, USA, and the O. Ross McIntyre, M.D. Endowment. M.S. received startup funding from the Dartmouth Cancer Center."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
