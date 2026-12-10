@@ -40,7 +40,7 @@ Ratio_Tgd17 <- runif(20, 0.2, 1)   # draws 21-40, one per Tgd17 row, in sheet or
 
 - **Values.** `Ratio` of the 20 Tgd17 rows = `0.2 + 0.8 * u`, so uniform on 0.2 to 1. The published values run from 0.2107 to 0.9478 (item 2).
 - **Stream positions.** The 20 draws are consecutive (draws 21–40) and follow the sheet's row order, which is ascending age. 21 draws come before them, and the sheet has 21 Tgd1 rows; those draws match no cell (item 4).
-- **Not derived.** The Tgd17 `Ratio` values are stored as the draws themselves, with no rounding step beyond Excel's 15 digits.
+- **Not derived.** The values are stored as the draws themselves, rounded only to Excel's 15 digits.
 - **Disclosure.** The paper does not say these values were simulated or generated.
 
 Run `python replay.py` (NumPy only; `rstream.py` reproduces R's generator) or `Rscript replay.R`. Each exits non-zero on any mismatch; `replay.py` writes `compare.csv`. Its last line:
@@ -86,7 +86,7 @@ Generated values are shown to 15 significant digits, as stored. `diff` is publis
 
 ## Is Fig. 6d plotted from these values?
 
-`python figure_dots.py` (needs the open-access PDF in `sources/`, Pillow and poppler) measures the height of each dot in the published panel. Dot height against `Ratio`: Tgd1 rho = 0.989 (21 dots), Tgd17 rho = 0.881 (20 dots), with no Tgd17 dot at age 56, where the sheet has no row. The legend dots for 0, 50 and 100 % measure 18, 37 and 55 px. The measurement is rough (hand-set crop, overlapping dots), but the figure is consistent with being drawn from this `Ratio` column, Tgd17 included.
+`python figure_dots.py` (needs the open-access PDF in `sources/`, Pillow and poppler) measures the height of each dot in the published panel. Dot height against `Ratio`: Tgd1 rho = 0.989 (21 dots), Tgd17 rho = 0.881 (20 dots), with no Tgd17 dot at age 56, where the sheet has no row. The legend dots for 0, 50 and 100 % measure 18, 37 and 55 px. The measurement is rough (hand-set crop, overlapping dots), but consistent with the figure being drawn from this `Ratio` column, Tgd17 included.
 
 ## Not explained
 
@@ -94,7 +94,7 @@ Generated values are shown to 15 significant digits, as stored. `diff` is publis
 - **Draws 0–20.** Nothing in the sheet equals them. That 21 equals the number of Tgd1 rows may be a coincidence or may reflect an earlier use of the stream.
 - **Where the Tgd17 `Ratio` values would otherwise come from.** The Tgd17 values are not fractions of whole cells, unlike Tgd1, and do not track `Expr` (items 1 and 3). We cannot say whether they replaced counts, were a placeholder, or arose in another way.
 - **The sign and scale of Tgd17 `Expr`** (all negative) is not described in the paper.
-- **The rest of the workbook.** The screen tested 299 numeric sequences in this workbook and filed this one finding (the screen's run record); that is a screen result, not proof that no other cell is generated.
+- **The rest of the workbook.** The screen tested 299 numeric sequences in this workbook and filed only this finding; that does not prove that no other cell is generated.
 
 ## Open checks
 
@@ -105,7 +105,7 @@ Generated values are shown to 15 significant digits, as stored. `diff` is publis
 
 ## Technical notes
 
-- Stream positions are 0-based draws after `set.seed(0)`. R scrambles the seed with a linear congruential generator, fills the 624-word Mersenne Twister state and scales each 32-bit word by 2^-32. `rstream.py` does this in NumPy.
+- Stream positions are 0-based draws after `set.seed(0)`. `rstream.py` reimplements R's seeding and Mersenne Twister in NumPy.
 - `runif(20, 0.2, 1)` is `0.2 + (1 − 0.2) * u`; `replay.R` checks that it equals `0.2 + 0.8 * runif(41)[22:41]` exactly.
 - A value counts as reproduced when the generated value printed with `%.15g` equals the stored value; the largest |diff| is 4.4e-16 (`compare.csv`).
 
@@ -166,7 +166,7 @@ cover the rest of the reproduction.
 | `checks.py` | consistency checks that need no generator |
 | `figure_dots.py` | rough check that the published Fig. 6d dot sizes follow `Ratio` (needs `sources/` PDF) |
 | `compare.csv` | published, generated (exact generator output) and diff (published − generated), with the draw used, written by `replay.py` |
-| `screen/` | `rngdetect screen` input columns and output for the Tgd1/Tgd17 columns, plus the original findings and run metadata |
+| `screen/` | `rngdetect screen` input columns and output for the Tgd1/Tgd17 columns, and the original findings |
 | `sources/` | the article PDF and Source Data workbook for local reference; not committed (see `.gitignore`) |
 | `rngdetect_replay_kit/` | the `rngdetect` replay kit: `published_values.csv` (each matched value with its sheet and cell), `replay.py`, `replay.R`, and the `compare.csv` they write |
 
